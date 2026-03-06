@@ -1,0 +1,43 @@
+name: VaultHound CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install rich pytest
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+
+      - name: Syntax check
+        run: |
+          python -m py_compile vaulthound.py
+          python -m py_compile core/patterns.py
+          python -m py_compile core/scanner.py
+          python -m py_compile core/dir_scan.py
+          python -m py_compile core/url_scan.py
+          python -m py_compile core/git_scan.py
+          python -m py_compile core/orchestrator.py
+          python -m py_compile output/reports.py
+          python -m py_compile utils/models.py
+
+      - name: Run tests
+        run: pytest tests/ -v --tb=short
