@@ -114,12 +114,19 @@ pytest tests/ -v
 
 ---
 
-## Part of ExploitCraft
+---
 
-| Tool | Purpose |
-|---|---|
-| [ReconNinja](https://github.com/ExploitCraft/ReconNinja) | 14-phase automated recon framework |
+## Part of the HackerInc/ExploitCraft Ecosystem
+
+| Tool | Description |
+|------|-------------|
+| [envleaks](https://github.com/ExploitCraft/envleaks) | Codebase & git history scanner (this repo) |
+| [gitdork](https://github.com/ExploitCraft/gitdork) | Google/Shodan dork generator |
+| [wifi-passview](https://github.com/ExploitCraft/wifi-passview) | Cross-platform WiFi credential dumper |
+| [ReconNinja](https://github.com/ExploitCraft/ReconNinja) | ReconNinja v6 — 21-phase recon framework |
 | **VaultHound** | Secret & credential scanner |
+
+---
 
 ---
 
