@@ -120,11 +120,11 @@ pytest tests/ -v
 
 | Tool | Description |
 |------|-------------|
-| [envleaks](https://github.com/ExploitCraft/envleaks) | Codebase & git history scanner (this repo) |
+| [envleaks](https://github.com/ExploitCraft/envleaks) | Codebase & git history scanner |
 | [gitdork](https://github.com/ExploitCraft/gitdork) | Google/Shodan dork generator |
 | [wifi-passview](https://github.com/ExploitCraft/wifi-passview) | Cross-platform WiFi credential dumper |
 | [ReconNinja](https://github.com/ExploitCraft/ReconNinja) | ReconNinja v6 — 21-phase recon framework |
-| **VaultHound** | Secret & credential scanner |
+| **VaultHound** | Secret & credential scanner (this repo) |
 
 ---
 
